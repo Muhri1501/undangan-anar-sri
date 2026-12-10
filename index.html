@@ -1,0 +1,719 @@
+<!DOCTYPE html>
+<html lang="id" data-bs-theme="light">
+<head>
+  <meta charset="UTF-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1.0, maximum-scale=5.0" />
+  <meta http-equiv="X-UA-Compatible" content="IE=edge" />
+
+  <!-- Primary Meta Tags -->
+  <title id="meta-title">The Wedding of Anar & Sri</title>
+  <meta name="title" id="meta-name-title" content="The Wedding of Anar & Sri" />
+  <meta name="description" id="meta-description" content="Tanpa mengurangi rasa hormat, kami mengundang Bapak/Ibu/Saudara/i untuk hadir di acara pernikahan kami." />
+  <meta name="theme-color" content="#5F7A61" />
+
+  <!-- Open Graph / WhatsApp / Facebook Preview -->
+  <meta property="og:type" content="website" />
+  <meta property="og:url" id="og-url" content="" />
+  <meta property="og:title" id="og-title" content="The Wedding of Anar & Sri" />
+  <meta property="og:description" id="og-description" content="Kepada Yth. Bapak/Ibu/Saudara/i, kami mengundang Anda untuk menghadiri acara pernikahan kami." />
+  <meta property="og:image" id="og-image" content="assets/img/cover.jpeg" />
+
+  <!-- Favicon -->
+  <link rel="icon" type="image/png" href="assets/img/LOGO.png" />
+  <link rel="apple-touch-icon" href="assets/img/LOGO.png" />
+
+  <!-- Google Fonts: Cinzel, Playfair Display, Poppins, Amiri -->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link href="https://fonts.googleapis.com/css2?family=Amiri:ital,wght@0,400;0,700;1,400&family=Cinzel:wght@500;600;700&family=Playfair+Display:ital,wght@0,500;0,600;0,700;1,500&family=Poppins:wght@300;400;500;600;700&display=swap" rel="stylesheet" />
+
+  <!-- Bootstrap 5.3 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/css/bootstrap.min.css" rel="stylesheet" crossorigin="anonymous" />
+  <!-- Bootstrap Icons -->
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.min.css" rel="stylesheet" />
+  <!-- Font Awesome (Opsional untuk ikon pendukung) -->
+  <link href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.5.2/css/all.min.css" rel="stylesheet" crossorigin="anonymous" />
+  <!-- AOS Animation CSS -->
+  <link href="https://unpkg.com/aos@2.3.4/dist/aos.css" rel="stylesheet" />
+  <!-- SweetAlert2 CSS -->
+  <link href="https://cdn.jsdelivr.net/npm/sweetalert2@11.12.4/dist/sweetalert2.min.css" rel="stylesheet" />
+
+  <!-- Custom Style -->
+  <link rel="stylesheet" href="assets/css/style.css" />
+
+  <style>
+    /* Custom Preloader dengan Latar Cover, Logo & Loading Bar */
+    #preloader.preloader-overlay {
+      background-image: linear-gradient(rgba(22, 34, 24, 0.72), rgba(22, 34, 24, 0.84)), url('assets/img/cover.jpeg');
+      background-size: cover;
+      background-position: center;
+      background-repeat: no-repeat;
+    }
+    #preloader .preloader-content {
+      position: relative;
+      z-index: 2;
+      padding: 28px 32px;
+      border-radius: 24px;
+      background: rgba(255, 255, 255, 0.1);
+      backdrop-filter: blur(8px);
+      -webkit-backdrop-filter: blur(8px);
+      border: 1px solid rgba(212, 175, 55, 0.35);
+      box-shadow: 0 12px 32px rgba(0, 0, 0, 0.3);
+    }
+    .custom-preloader-logo {
+      width: 92px;
+      height: 92px;
+      object-fit: contain;
+      border-radius: 50%;
+      box-shadow: 0 8px 24px rgba(0, 0, 0, 0.35);
+      animation: logoPulse 1.8s ease-in-out infinite;
+    }
+    .custom-loading-bar-track {
+      width: 210px;
+      height: 6px;
+      background-color: rgba(255, 255, 255, 0.24);
+      border-radius: 999px;
+      overflow: hidden;
+      margin: 18px auto 12px;
+      position: relative;
+    }
+    .custom-loading-bar-fill {
+      height: 100%;
+      width: 45%;
+      background: linear-gradient(90deg, #D4AF37, #FFF3C4, #D4AF37);
+      border-radius: 999px;
+      animation: loadingBarSlide 1.4s ease-in-out infinite;
+    }
+    @keyframes logoPulse {
+      0%, 100% { transform: scale(1); }
+      50% { transform: scale(1.06); }
+    }
+    @keyframes loadingBarSlide {
+      0% { transform: translateX(-110%); }
+      50% { transform: translateX(65%); }
+      100% { transform: translateX(230%); }
+    }
+    /* Branding Footer & Cover */
+    .creator-badge-cover {
+      display: inline-flex;
+      align-items: center;
+      justify-content: center;
+      gap: 8px;
+      margin-top: 14px;
+      padding: 4px 14px;
+      border-radius: 999px;
+      background: rgba(255, 255, 255, 0.14);
+      backdrop-filter: blur(4px);
+    }
+    .creator-badge-cover img,
+    .creator-badge-footer img {
+      width: 24px;
+      height: 24px;
+      object-fit: contain;
+      border-radius: 50%;
+    }
+  </style>
+</head>
+<body class="cover-locked">
+
+  <!-- ==================== 1. LOADING SCREEN ==================== -->
+  <div id="preloader" class="preloader-overlay" aria-label="Memuat undangan">
+    <div class="preloader-content text-center">
+      <img src="assets/img/LOGO.png" alt="Logo Muhrin" class="custom-preloader-logo" />
+      <div class="custom-loading-bar-track" role="progressbar" aria-label="Memuat">
+        <div class="custom-loading-bar-fill"></div>
+      </div>
+      <p class="small text-white tracking-widest text-uppercase mb-0">Memuat Undangan...</p>
+    </div>
+  </div>
+
+  <!-- ==================== 2. HALAMAN PEMBUKA (COVER / AMPLOP) ==================== -->
+  <section id="cover-section" class="cover-wrapper">
+    <div class="cover-bg" id="cover-bg"></div>
+    <div class="cover-overlay"></div>
+    <div class="islamic-pattern-overlay"></div>
+
+    <!-- Efek Lipatan Amplop Atas & Bawah -->
+    <div class="envelope-flap envelope-top" aria-hidden="true"></div>
+    <div class="envelope-flap envelope-bottom" aria-hidden="true"></div>
+
+    <div class="container cover-container position-relative z-3 text-center text-white d-flex flex-column justify-content-between py-4 py-md-5">
+      <div class="cover-header mt-2">
+        <div class="bismillah-frame mx-auto mb-2">
+          <p class="font-arabic bismillah-text mb-0">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيمِ</p>
+        </div>
+        <p class="cover-subtitle text-uppercase mb-1">The Wedding Of</p>
+        <h1 class="cover-couple-names font-heading my-2">
+          <span id="cover-groom-name">Anar</span>
+          <span class="ampersand-gold">&amp;</span>
+          <span id="cover-bride-name">Sri</span>
+        </h1>
+        <div class="cover-date-badge mx-auto mt-2">
+          <i class="bi bi-calendar-heart me-1"></i>
+          <span id="cover-wedding-date">Rabu, 16 Desember 2026</span>
+        </div>
+      </div>
+
+      <!-- Kartu Penerima Tamu & Tombol Buka Undangan -->
+      <div class="cover-footer mb-2">
+        <div class="guest-invitation-card mx-auto">
+          <p class="small mb-1 text-cream-soft">Kepada Yth.<br>Bapak/Ibu/Saudara/i</p>
+          <h2 id="guest-name-display" class="guest-name-text my-2">Tamu Undangan</h2>
+          <p class="tiny-note mb-3 text-cream-soft">Mohon maaf apabila ada kesalahan penulisan nama/gelar</p>
+          <button type="button" id="btn-open-invitation" class="btn btn-gold-luxury btn-lg px-4 py-2 rounded-pill shadow-lg">
+            <i class="bi bi-envelope-open-heart me-2"></i>BUKA UNDANGAN
+          </button>
+        </div>
+
+        <!-- Branding Pembuat di Bagian Bawah Cover -->
+        <div class="creator-badge-cover">
+          <img src="assets/img/LOGO.png" alt="Logo Muhrin" />
+          <span class="tiny-note text-cream-soft mb-0">Dibuat oleh <strong>Muhrin</strong></span>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ==================== 3. HALAMAN UTAMA UNDANGAN ==================== -->
+  <main id="main-invitation" class="main-content d-none">
+
+    <!-- A. HERO SECTION -->
+    <section id="section-home" class="hero-section position-relative overflow-hidden">
+      <div class="hero-parallax-bg" id="hero-bg"></div>
+      <div class="hero-gradient-mask"></div>
+      <div class="islamic-pattern-subtle"></div>
+
+      <!-- Ornamen Floral Mengambang -->
+      <div class="floating-leaf leaf-1" aria-hidden="true"><i class="bi bi-flower1"></i></div>
+      <div class="floating-leaf leaf-2" aria-hidden="true"><i class="bi bi-flower2"></i></div>
+
+      <div class="container position-relative z-2 min-vh-100 d-flex flex-column justify-content-center align-items-center text-center py-5">
+        <div class="hero-arch-frame p-4 p-md-5" data-aos="zoom-in" data-aos-duration="1000">
+          <p class="font-arabic fs-3 gold-text mb-2">السَّلَامُ عَلَيْكُمْ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ</p>
+          <p class="text-uppercase tracking-widest small text-sage-dark fw-semibold mb-2">The Wedding</p>
+
+          <div class="hero-photo-oval mx-auto my-3 shadow">
+            <img id="hero-couple-photo" src="assets/img/cover.jpeg" alt="Foto Mempelai" loading="eager" />
+          </div>
+
+          <h1 class="hero-title font-heading text-sage-deep my-2">
+            <span id="hero-groom-full">Anwar Syafrudin</span>
+            <span class="d-block d-sm-inline gold-text mx-2">&amp;</span>
+            <span id="hero-bride-full">Sri Wulandari</span>
+          </h1>
+
+          <div class="gold-divider mx-auto my-3">
+            <span><i class="bi bi-diamond-fill"></i></span>
+          </div>
+
+          <p class="hero-date fw-medium text-sage-dark mb-3" id="hero-wedding-date">Rabu, 16 Desember 2026</p>
+          <p class="hero-quote fst-italic text-muted mx-auto mb-4" id="hero-romantic-quote">
+            “Dan di antara tanda-tanda kekuasaan-Nya ialah Dia menciptakan untukmu isteri-isteri dari jenismu sendiri...”
+          </p>
+
+          <a href="#section-quran" class="scroll-down-indicator text-decoration-none" aria-label="Gulir ke bawah">
+            <span class="small d-block mb-1">Gulir ke Bawah</span>
+            <i class="bi bi-chevron-double-down fs-5"></i>
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- B. AYAT SUCI AL-QUR'AN (QS. AR-RUM: 21) -->
+    <section id="section-quran" class="py-5 bg-cream-soft position-relative">
+      <div class="container py-3">
+        <div class="islamic-card-ornate mx-auto text-center p-4 p-md-5" data-aos="fade-up">
+          <div class="arabic-ribbon mb-3">
+            <span class="badge rounded-pill bg-sage-soft text-sage-deep px-3 py-2">
+              <i class="bi bi-book-half me-1"></i> QS. Ar-Rum : 21
+            </span>
+          </div>
+          <p class="font-arabic quran-arabic-text my-4" dir="rtl" lang="ar">
+            وَمِنْ آيَاتِهِ أَنْ خَلَقَ لَكُمْ مِنْ أَنْفُسِكُمْ أَزْوَاجًا لِتَسْكُنُوا إِلَيْهَا وَجَعَلَ بَيْنَكُمْ مَوَدَّةً وَرَحْمَةً ۚ إِنَّ فِي ذَٰلِكَ لَآيَاتٍ لِقَوْمٍ يَتَفَكَّرُونَ
+          </p>
+          <p class="quran-latin fst-italic text-sage-dark small mb-3">
+            “Wa min āyātihī an khalaqa lakum min anfusikum azwājal litaskunū ilaihā wa ja'ala bainakum mawaddataw wa raḥmah, inna fī żālika la'āyātil liqaumiy yatafakkarūn.”
+          </p>
+          <div class="gold-divider-sm mx-auto my-3"></div>
+          <p class="quran-translation text-muted mb-0 mx-auto">
+            “Dan di antara tanda-tanda (kebesaran)-Nya ialah Dia menciptakan pasangan-pasangan untukmu dari jenismu sendiri, agar kamu cenderung dan merasa tenteram kepadanya, dan Dia menjadikan di antaramu rasa kasih dan sayang. Sungguh, pada yang demikian itu benar-benar terdapat tanda-tanda (kebesaran Allah) bagi kaum yang berpikir.”
+          </p>
+        </div>
+      </div>
+    </section>
+
+    <!-- C. PROFIL MEMPELAI -->
+    <section id="section-couple" class="py-5 bg-white position-relative">
+      <div class="container py-3">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <p class="font-arabic fs-4 gold-text mb-1">بِسْمِ اللَّهِ الرَّحْمَنِ الرَّحِيم</p>
+          <h2 class="section-title font-heading text-sage-deep">Mempelai Berbahagia</h2>
+          <p class="text-muted mx-auto max-w-600">
+            Maha Suci Allah SWT yang telah menciptakan makhluk-Nya berpasang-pasangan. Ya Allah, perkenankanlah kami merangkai kasih sayang yang Kau ciptakan di antara putra-putri kami:
+          </p>
+        </div>
+
+        <div class="row align-items-center justify-content-center g-4 g-lg-5">
+          <!-- Mempelai Pria -->
+          <div class="col-12 col-md-5" data-aos="fade-up" data-aos-delay="100">
+            <div class="couple-profile-card text-center p-4">
+              <div class="couple-frame-wrapper mx-auto mb-3">
+                <div class="couple-geo-ring"></div>
+                <img id="groom-photo" src="assets/img/pria.jpeg" alt="Mempelai Pria" class="couple-avatar" loading="lazy" />
+              </div>
+              <span class="badge bg-gold-soft text-gold-dark mb-2">Mempelai Pria</span>
+              <h3 id="groom-fullname" class="font-heading text-sage-deep h4 mb-2">Anwar Syafrudin</h3>
+              <p class="small text-muted mb-1" id="groom-child-order">Putra Kedua dari</p>
+              <p class="fw-medium text-dark mb-3" id="groom-parents">Bapak Syafrudin &amp; Ibu Halimah Hamzah</p>
+            </div>
+          </div>
+
+          <!-- Simbol Tengah -->
+          <div class="col-12 col-md-2 text-center" data-aos="zoom-in" data-aos-delay="150">
+            <div class="couple-middle-ampersand mx-auto">
+              <span class="font-heading">&amp;</span>
+            </div>
+          </div>
+
+          <!-- Mempelai Wanita -->
+          <div class="col-12 col-md-5" data-aos="fade-up" data-aos-delay="200">
+            <div class="couple-profile-card text-center p-4">
+              <div class="couple-frame-wrapper mx-auto mb-3">
+                <div class="couple-geo-ring"></div>
+                <img id="bride-photo" src="assets/img/wanita.jpeg" alt="Mempelai Wanita" class="couple-avatar" loading="lazy" />
+              </div>
+              <span class="badge bg-gold-soft text-gold-dark mb-2">Mempelai Wanita</span>
+              <h3 id="bride-fullname" class="font-heading text-sage-deep h4 mb-2">Sri Wulandari</h3>
+              <p class="small text-muted mb-1" id="bride-child-order">Putri Kedua dari</p>
+              <p class="fw-medium text-dark mb-3" id="bride-parents">Bapak Alm. Abdullah &amp; Ibu Sari Banu</p>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- D. HITUNG MUNDUR & E. DETAIL ACARA -->
+    <section id="section-event" class="py-5 bg-sage-pattern position-relative">
+      <div class="container py-3">
+        <div class="section-header text-center mb-4" data-aos="fade-up">
+          <p class="text-uppercase tracking-widest small gold-text fw-semibold mb-1">Save The Date</p>
+          <h2 class="section-title font-heading text-sage-deep">Waktu &amp; Tempat Acara</h2>
+        </div>
+
+        <!-- Countdown Timer Box -->
+        <div class="countdown-wrapper mx-auto mb-5" data-aos="zoom-in">
+          <div id="countdown-grid" class="row g-2 g-sm-3 justify-content-center text-center">
+            <div class="col-3">
+              <div class="countdown-box">
+                <span id="cd-days" class="cd-number font-heading">00</span>
+                <span class="cd-label">Hari</span>
+              </div>
+            </div>
+            <div class="col-3">
+              <div class="countdown-box">
+                <span id="cd-hours" class="cd-number font-heading">00</span>
+                <span class="cd-label">Jam</span>
+              </div>
+            </div>
+            <div class="col-3">
+              <div class="countdown-box">
+                <span id="cd-minutes" class="cd-number font-heading">00</span>
+                <span class="cd-label">Menit</span>
+              </div>
+            </div>
+            <div class="col-3">
+              <div class="countdown-box">
+                <span id="cd-seconds" class="cd-number font-heading">00</span>
+                <span class="cd-label">Detik</span>
+              </div>
+            </div>
+          </div>
+
+          <!-- Status Khusus Jika Acara Sedang Berlangsung / Telah Selesai -->
+          <div id="event-status-banner" class="alert alert-gold-luxury text-center mt-3 mb-0 d-none" role="alert">
+            <i class="bi bi-stars me-2"></i>
+            <span id="event-status-text">Acara pernikahan sedang berlangsung. Mohon doa restu!</span>
+          </div>
+        </div>
+
+        <!-- Kartu Akad Nikah & Resepsi -->
+        <div class="row g-4 justify-content-center">
+          <!-- Akad Nikah -->
+          <div class="col-12 col-lg-5" data-aos="fade-up" data-aos-delay="100">
+            <div class="event-card h-100 p-4 p-md-5 text-center">
+              <div class="event-icon-circle mx-auto mb-3">
+                <i class="bi bi-moon-stars-fill"></i>
+              </div>
+              <h3 id="akad-title" class="font-heading text-sage-deep h3 mb-3">Akad Nikah</h3>
+              <div class="gold-divider-sm mx-auto mb-3"></div>
+
+              <div class="event-detail-item mb-2">
+                <i class="bi bi-calendar-event gold-text me-2"></i>
+                <span id="akad-date" class="fw-semibold">Rabu, 16 Desember 2026</span>
+              </div>
+              <div class="event-detail-item mb-3">
+                <i class="bi bi-clock gold-text me-2"></i>
+                <span id="akad-time">09.00 WITA – Selesai</span>
+              </div>
+
+              <div class="venue-box p-3 rounded-3 mb-4">
+                <p id="akad-venue" class="fw-bold text-sage-deep mb-1">Kediaman Mempelai</p>
+                <p id="akad-address" class="small text-muted mb-0">Dsn Puutara II, RT 003 RW 002, Desa Puutara, Pulau Ende</p>
+              </div>
+
+              <div class="d-flex flex-wrap justify-content-center gap-2">
+                <a id="akad-maps-btn" href="https://maps.app.goo.gl/3qP9Woj8zT9nffmx7" target="_blank" rel="noopener noreferrer" class="btn btn-sage-luxury rounded-pill px-4">
+                  <i class="bi bi-geo-alt-fill me-1"></i> Google Maps
+                </a>
+                <button type="button" class="btn btn-outline-gold rounded-pill px-3 btn-save-calendar" data-event="akad">
+                  <i class="bi bi-calendar-plus me-1"></i> Ingatkan
+                </button>
+              </div>
+            </div>
+          </div>
+
+          <!-- Resepsi -->
+          <div class="col-12 col-lg-5" data-aos="fade-up" data-aos-delay="200">
+            <div class="event-card h-100 p-4 p-md-5 text-center">
+              <div class="event-icon-circle mx-auto mb-3">
+                <i class="bi bi-hearts"></i>
+              </div>
+              <h3 id="resepsi-title" class="font-heading text-sage-deep h3 mb-3">Resepsi Pernikahan</h3>
+              <div class="gold-divider-sm mx-auto mb-3"></div>
+
+              <div class="event-detail-item mb-2">
+                <i class="bi bi-calendar-event gold-text me-2"></i>
+                <span id="resepsi-date" class="fw-semibold">Rabu, 16 Desember 2026</span>
+              </div>
+              <div class="event-detail-item mb-3">
+                <i class="bi bi-clock gold-text me-2"></i>
+                <span id="resepsi-time">11.00 WITA – Selesai</span>
+              </div>
+
+              <div class="venue-box p-3 rounded-3 mb-4">
+                <p id="resepsi-venue" class="fw-bold text-sage-deep mb-1">Kediaman Mempelai</p>
+                <p id="resepsi-address" class="small text-muted mb-0">Dsn Puutara II, RT 003 RW 002, Desa Puutara, Pulau Ende</p>
+              </div>
+
+              <div class="d-flex flex-wrap justify-content-center gap-2">
+                <a id="resepsi-maps-btn" href="https://maps.app.goo.gl/3qP9Woj8zT9nffmx7" target="_blank" rel="noopener noreferrer" class="btn btn-sage-luxury rounded-pill px-4">
+                  <i class="bi bi-geo-alt-fill me-1"></i> Google Maps
+                </a>
+                <button type="button" class="btn btn-outline-gold rounded-pill px-3 btn-save-calendar" data-event="resepsi">
+                  <i class="bi bi-calendar-plus me-1"></i> Ingatkan
+                </button>
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- F. GALERI FOTO PREWEDDING -->
+    <section id="section-gallery" class="py-5 bg-cream-soft">
+      <div class="container py-3">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <p class="text-uppercase tracking-widest small gold-text fw-semibold mb-1">Captured Moments</p>
+          <h2 class="section-title font-heading text-sage-deep">Galeri Foto Prewedding</h2>
+          <p class="text-muted mx-auto max-w-600">Potret kebahagiaan dalam bingkai doa menuju hari yang dinanti.</p>
+        </div>
+
+        <!-- Grid Galeri Foto Modern -->
+        <div id="gallery-grid" class="row g-3 g-md-4">
+          <!-- Item galeri dirender dinamis dari config.js -->
+        </div>
+      </div>
+    </section>
+
+    <!-- 6. HADIAH PERNIKAHAN DIGITAL (WEDDING GIFT) -->
+    <section id="section-gift" class="py-5 bg-white">
+      <div class="container py-3">
+        <div class="section-header text-center mb-5" data-aos="fade-up">
+          <p class="text-uppercase tracking-widest small gold-text fw-semibold mb-1">Wedding Gift</p>
+          <h2 class="section-title font-heading text-sage-deep">Tanda Kasih &amp; Hadiah</h2>
+          <p id="gift-subtitle" class="text-muted mx-auto max-w-600">
+            Doa restu Anda merupakan karunia yang sangat berarti bagi kami.
+          </p>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <!-- Kartu BANK BRI -->
+          <div id="gift-card-bri" class="col-12 col-md-6 col-lg-5" data-aos="fade-up" data-aos-delay="200">
+            <div class="digital-wallet-card bri-card h-100 p-4">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <div class="wallet-brand-badge bri-badge">
+                  <span class="fw-bold tracking-wide">BANK BRI</span>
+                </div>
+                <i class="bi bi-credit-card-2-front fs-3 gold-text"></i>
+              </div>
+              <p class="small text-muted mb-1">Nomor Rekening BRI</p>
+              <div class="d-flex align-items-center justify-content-between bg-light rounded-3 px-3 py-2 mb-2 border">
+                <span id="bri-number" class="fw-bold fs-5 text-dark font-monospace">3488 0105 7583 533</span>
+                <button type="button" class="btn btn-sm btn-sage-luxury rounded-pill px-3 btn-copy" data-copy-target="bri-number" data-label="Nomor Rekening BRI">
+                  <i class="bi bi-copy me-1"></i> Salin
+                </button>
+              </div>
+              <p class="small mb-0 text-sage-deep">Nama : <strong id="bri-owner">SRIWULANDARI ABDULLAH</strong></p>
+            </div>
+          </div>
+
+          <div id="gift-card-physical" class="col-12 col-md-6 col-lg-5" data-aos="fade-up" data-aos-delay="300">
+            <div class="digital-wallet-card h-100 p-4 d-flex flex-column justify-content-between">
+              <div>
+                <div class="d-flex justify-content-between align-items-center mb-3">
+                  <span class="badge bg-sage-soft text-sage-deep"><i class="bi bi-gift me-1"></i> Kirim Kado Fisik</span>
+                  <i class="bi bi-box2-heart fs-4 gold-text"></i>
+                </div>
+                <p class="fw-bold text-sage-deep mb-1" id="physical-recipient">Anwar Syafrudin &amp; Sri Wulandari</p>
+                <p class="small text-muted mb-2" id="physical-phone">082145022899</p>
+                <p class="small text-dark bg-light p-3 rounded-3 border mb-3" id="physical-address">
+                  Dsn Puutara II, RT 003 RW 002, Desa Puutara, Pulau Ende
+                </p>
+              </div>
+              <button type="button" class="btn btn-outline-sage btn-sm rounded-pill w-100 btn-copy" data-copy-target="physical-address" data-label="Alamat Pengiriman Kado">
+                <i class="bi bi-copy me-1"></i> Salin Alamat Pengiriman
+              </button>
+            </div>
+          </div>
+        </div>
+
+        <!-- Tombol Konfirmasi Transfer WhatsApp -->
+        <div class="text-center mt-4" data-aos="fade-up">
+          <a id="btn-confirm-gift-wa" href="#" target="_blank" rel="noopener noreferrer" class="btn btn-gold-luxury rounded-pill px-4 py-2 shadow-sm">
+            <i class="bi bi-whatsapp me-2"></i>Konfirmasi Transfer via WhatsApp
+          </a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. UCAPAN SELAMAT & RSVP (BUKU TAMU DIGITAL) -->
+    <section id="section-rsvp" class="py-5 bg-sage-pattern position-relative">
+      <div class="container py-3">
+        <div class="section-header text-center mb-4" data-aos="fade-up">
+          <p class="text-uppercase tracking-widest small gold-text fw-semibold mb-1">Wishes &amp; RSVP</p>
+          <h2 class="section-title font-heading text-sage-deep">Ucapan Selamat &amp; Doa Restu</h2>
+          <p id="closing-prayer-text" class="text-muted mx-auto max-w-600">
+            Merupakan suatu kehormatan dan kebahagiaan bagi kami apabila Bapak/Ibu/Saudara/i berkenan hadir untuk memberikan doa restu kepada kedua mempelai.
+          </p>
+        </div>
+
+        <!-- Statistik Kehadiran & Ucapan -->
+        <div class="row g-2 g-md-3 justify-content-center mb-4 max-w-800 mx-auto" data-aos="fade-up">
+          <div class="col-3">
+            <div class="rsvp-stat-box text-center p-2 p-md-3 rounded-3">
+              <div id="stat-total" class="fs-4 fw-bold text-sage-deep">0</div>
+              <div class="tiny-note text-muted">Ucapan</div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="rsvp-stat-box text-center p-2 p-md-3 rounded-3">
+              <div id="stat-hadir" class="fs-4 fw-bold text-success">0</div>
+              <div class="tiny-note text-muted">Hadir</div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="rsvp-stat-box text-center p-2 p-md-3 rounded-3">
+              <div id="stat-ragu" class="fs-4 fw-bold text-warning">0</div>
+              <div class="tiny-note text-muted">Ragu</div>
+            </div>
+          </div>
+          <div class="col-3">
+            <div class="rsvp-stat-box text-center p-2 p-md-3 rounded-3">
+              <div id="stat-tidak" class="fs-4 fw-bold text-danger">0</div>
+              <div class="tiny-note text-muted">Tidak Hadir</div>
+            </div>
+          </div>
+        </div>
+
+        <div class="row g-4 justify-content-center">
+          <!-- Form Kirim Ucapan -->
+          <div class="col-12 col-lg-5" data-aos="fade-up" data-aos-delay="100">
+            <div class="rsvp-form-card p-4 rounded-4 bg-white shadow-sm">
+              <div class="d-flex justify-content-between align-items-center mb-3">
+                <h3 class="h5 font-heading text-sage-deep mb-0">Kirim Doa &amp; Konfirmasi</h3>
+              </div>
+
+              <form id="rsvp-form" novalidate>
+                <div class="mb-3">
+                  <label for="rsvp-name" class="form-label small fw-semibold">Nama Lengkap <span class="text-danger">*</span></label>
+                  <input type="text" class="form-control" id="rsvp-name" placeholder="Masukkan nama Anda" required maxlength="80" />
+                </div>
+
+                <div class="mb-3">
+                  <label for="rsvp-attendance" class="form-label small fw-semibold">Konfirmasi Kehadiran <span class="text-danger">*</span></label>
+                  <select class="form-select" id="rsvp-attendance" required>
+                    <option value="Hadir">Hadir</option>
+                    <option value="Tidak Hadir">Tidak Hadir</option>
+                    <option value="Masih Ragu">Masih Ragu</option>
+                  </select>
+                </div>
+
+                <div class="mb-3">
+                  <label for="rsvp-message" class="form-label small fw-semibold">Ucapan &amp; Doa untuk Pengantin <span class="text-danger">*</span></label>
+                  <textarea class="form-control" id="rsvp-message" rows="4" placeholder="Tuliskan ucapan selamat dan doa terbaik Anda..." required maxlength="500"></textarea>
+                </div>
+
+                <button type="submit" id="btn-submit-rsvp" class="btn btn-sage-luxury w-100 rounded-pill py-2 fw-semibold">
+                  <i class="bi bi-send-fill me-2"></i>Kirim Ucapan &amp; Doa
+                </button>
+              </form>
+            </div>
+          </div>
+
+          <!-- Daftar Ucapan Masuk -->
+          <div class="col-12 col-lg-6" data-aos="fade-up" data-aos-delay="200">
+            <div class="rsvp-list-card p-4 rounded-4 bg-white shadow-sm h-100">
+              <div class="d-flex justify-content-between align-items-center mb-3 pb-2 border-bottom">
+                <h3 class="h5 font-heading text-sage-deep mb-0">Doa Restu Tamu</h3>
+                <button type="button" id="btn-refresh-wishes" class="btn btn-sm btn-light rounded-pill" title="Muat ulang ucapan">
+                  <i class="bi bi-arrow-clockwise"></i> Segarkan
+                </button>
+              </div>
+
+              <div id="wishes-container" class="wishes-scroll-area">
+                <!-- Daftar ucapan dirender oleh script.js -->
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 9. BAGIKAN UNDANGAN & PENUTUP -->
+    <section id="section-share" class="py-5 bg-white text-center">
+      <div class="container py-3" data-aos="fade-up">
+        <p class="font-arabic fs-3 gold-text mb-2">وَعَلَيْكُمُ السَّلَامُ وَرَحْمَةُ اللَّهِ وَبَرَكَاتُهُ</p>
+        <h2 class="font-heading text-sage-deep h3 mb-2">Terima Kasih Atas Doa Restu Anda</h2>
+        <p class="text-muted small mx-auto max-w-600 mb-4">
+          Kami yang berbahagia, Keluarga Besar Kedua Mempelai.<br>
+          <strong class="text-sage-deep" id="footer-couple-names">Anar &amp; Sri</strong>
+        </p>
+
+        <!-- Bagikan Undangan -->
+        <div class="share-box mx-auto p-4 rounded-4 bg-cream-soft max-w-600 mb-4">
+          <p class="small fw-semibold text-sage-deep mb-3">
+            <i class="bi bi-share-fill gold-text me-1"></i> Bagikan Kabar Bahagia Ini
+          </p>
+          <div class="d-flex flex-wrap justify-content-center gap-2">
+            <button type="button" id="btn-share-wa" class="btn btn-success rounded-pill px-3">
+              <i class="bi bi-whatsapp me-1"></i> WhatsApp
+            </button>
+            <button type="button" id="btn-share-fb" class="btn btn-primary rounded-pill px-3">
+              <i class="bi bi-facebook me-1"></i> Facebook
+            </button>
+            <button type="button" id="btn-copy-link" class="btn btn-outline-sage rounded-pill px-3">
+              <i class="bi bi-link-45deg me-1"></i> Salin Link
+            </button>
+            <button type="button" id="btn-native-share" class="btn btn-gold-luxury rounded-pill px-3">
+              <i class="bi bi-send me-1"></i> Bagikan Lainnya
+            </button>
+          </div>
+        </div>
+
+        <!-- Pengaturan Mode Hemat Animasi -->
+        <div class="d-inline-flex align-items-center gap-2 px-3 py-2 rounded-pill bg-light border">
+          <div class="form-check form-switch mb-0">
+            <input class="form-check-input" type="checkbox" role="switch" id="toggle-reduced-motion" />
+            <label class="form-check-label small text-muted" for="toggle-reduced-motion">Mode Hemat Animasi</label>
+          </div>
+        </div>
+
+        <footer class="mt-4 pt-3 border-top">
+          <div class="creator-badge-footer d-inline-flex align-items-center justify-content-center gap-2 mb-1">
+            <img src="assets/img/LOGO.png" alt="Logo Muhrin" />
+            <span class="small text-sage-deep fw-medium">Dibuat oleh <strong>Muhrin</strong></span>
+          </div>
+          <p class="tiny-note text-muted mb-0">
+            Islami Luxury Digital Wedding
+          </p>
+        </footer>
+      </div>
+    </section>
+
+  </main>
+
+  <!-- ==================== 4. LIGHTBOX MODAL GALERI ==================== -->
+  <div class="modal fade" id="galleryLightboxModal" tabindex="-1" aria-hidden="true">
+    <div class="modal-dialog modal-dialog-centered modal-lg">
+      <div class="modal-content bg-dark text-white border-0 rounded-4 overflow-hidden">
+        <div class="modal-header border-0 py-2 px-3">
+          <span id="lightbox-counter" class="small text-light">1 / 6</span>
+          <button type="button" class="btn-close btn-close-white" data-bs-dismiss="modal" aria-label="Tutup"></button>
+        </div>
+        <div class="modal-body p-0 text-center position-relative bg-black">
+          <img id="lightbox-img" src="" alt="Preview Galeri" class="img-fluid lightbox-main-img" />
+          <button type="button" id="lightbox-prev" class="lightbox-nav-btn prev" aria-label="Foto sebelumnya">
+            <i class="bi bi-chevron-left"></i>
+          </button>
+          <button type="button" id="lightbox-next" class="lightbox-nav-btn next" aria-label="Foto berikutnya">
+            <i class="bi bi-chevron-right"></i>
+          </button>
+        </div>
+        <div class="modal-footer border-0 justify-content-center py-2">
+          <p id="lightbox-caption" class="small text-cream-soft mb-0"></p>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ==================== 5. FLOATING CONTROLS (MUSIK & BACK TO TOP) ==================== -->
+  <div id="floating-controls" class="floating-controls d-none">
+    <!-- Tombol Back To Top -->
+    <button type="button" id="btn-back-to-top" class="floating-circle-btn mb-2 d-none" title="Kembali ke atas" aria-label="Kembali ke atas">
+      <i class="bi bi-arrow-up"></i>
+    </button>
+
+    <!-- Panel Volume & Tombol Musik Terpisah -->
+    <div class="music-control-group d-flex flex-column align-items-center">
+      <div id="volume-popover" class="volume-popover shadow-sm d-none mb-2">
+        <label for="music-volume-slider" class="visually-hidden">Volume Musik</label>
+        <input type="range" id="music-volume-slider" min="0" max="1" step="0.05" value="0.65" />
+      </div>
+      <button type="button" id="btn-toggle-volume" class="floating-mini-btn mb-1" title="Atur Volume" aria-label="Atur Volume">
+        <i class="bi bi-volume-up-fill"></i>
+      </button>
+      <button type="button" id="btn-music-toggle" class="floating-circle-btn music-btn" title="Putar / Jeda Musik" aria-label="Putar atau Jeda Musik">
+        <i id="music-icon" class="bi bi-disc-fill"></i>
+      </button>
+    </div>
+  </div>
+
+  <!-- Audio Element -->
+  <audio id="bg-music" loop preload="metadata">
+    <source id="bg-music-source" src="assets/music/wedding.mp3" type="audio/mpeg" />
+  </audio>
+
+  <!-- ==================== 6. BOTTOM NAVIGATION BAR (WAJIB) ==================== -->
+  <nav id="bottom-navbar" class="bottom-nav-bar d-none" aria-label="Navigasi Utama Undangan">
+    <div class="bottom-nav-inner">
+      <a href="#section-home" class="bottom-nav-item active" data-target="section-home">
+        <i class="bi bi-house-heart-fill"></i>
+        <span>Home</span>
+      </a>
+      <a href="#section-couple" class="bottom-nav-item" data-target="section-couple">
+        <i class="bi bi-people-fill"></i>
+        <span>Mempelai</span>
+      </a>
+      <a href="#section-event" class="bottom-nav-item" data-target="section-event">
+        <i class="bi bi-calendar2-heart-fill"></i>
+        <span>Acara</span>
+      </a>
+      <a href="#section-gallery" class="bottom-nav-item" data-target="section-gallery">
+        <i class="bi bi-images"></i>
+        <span>Galeri</span>
+      </a>
+      <a href="#section-rsvp" class="bottom-nav-item" data-target="section-rsvp">
+        <i class="bi bi-chat-square-heart-fill"></i>
+        <span>Ucapan</span>
+      </a>
+    </div>
+  </nav>
+
+  <!-- Scripts: Config -> Bootstrap -> AOS -> SweetAlert2 -> Main Script -->
+  <script src="config.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.3/dist/js/bootstrap.bundle.min.js" crossorigin="anonymous"></script>
+  <script src="https://unpkg.com/aos@2.3.4/dist/aos.js"></script>
+  <script src="https://cdn.jsdelivr.net/npm/sweetalert2@11.12.4/dist/sweetalert2.all.min.js"></script>
+  <script src="assets/js/script.js"></script>
+</body>
+</html>
