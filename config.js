@@ -20,7 +20,7 @@ const WEDDING_CONFIG = {
     groom: {
       nickname: "Anar",
       fullName: "Anwar Syafrudin",
-      childOrder: "Putra Kedua",
+      childOrder: "Anak Kedua",
       fatherName: "Bapak Syafrudin",
       motherName: "Ibu Halimah Hamzah",
       photo: "assets/img/pria.jpeg"
@@ -28,7 +28,7 @@ const WEDDING_CONFIG = {
     bride: {
       nickname: "Sri",
       fullName: "Sri Wulandari",
-      childOrder: "Putri Kedua",
+      childOrder: "Anak Kedua",
       fatherName: "Bapak Alm. Abdullah",
       motherName: "Ibu Sari Banu",
       photo: "assets/img/wanita.jpeg"
